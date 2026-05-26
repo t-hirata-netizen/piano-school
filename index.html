@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ひだまりピアノ教室は、子どもから大人まで通える地域密着のピアノ教室です。無料体験レッスン受付中。">
+    <title>ひだまりピアノ教室 | 子どもと大人の個人レッスン</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="ひだまりピアノ教室 ホーム">
+        <span class="brand-mark" aria-hidden="true">♪</span>
+        <span>
+          <strong>ひだまりピアノ教室</strong>
+          <small>Hidamari Piano Studio</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#lessons">レッスン</a>
+        <a href="#price">料金</a>
+        <a href="#teacher">講師</a>
+        <a href="#faq">よくある質問</a>
+        <a class="nav-cta" href="#trial">体験予約</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="ひだまりピアノ教室">
+        <img class="hero-image" src="assets/piano-studio-hero.png" alt="明るい窓辺のピアノ教室">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">東京都内・駅徒歩5分</p>
+          <h1>ひだまりピアノ教室</h1>
+          <p class="hero-copy">はじめて鍵盤にふれる日から、好きな曲を自分らしく奏でる日まで。小さな成功を積み重ねる、やさしい個人レッスンです。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#trial">
+              無料体験を予約
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a class="button secondary" href="#lessons">レッスンを見る</a>
+          </div>
+          <dl class="hero-facts" aria-label="教室概要">
+            <div>
+              <dt>対象</dt>
+              <dd>3歳から大人</dd>
+            </div>
+            <div>
+              <dt>形式</dt>
+              <dd>完全個人</dd>
+            </div>
+            <div>
+              <dt>体験</dt>
+              <dd>30分無料</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="intro section">
+        <div class="section-heading">
+          <p class="eyebrow">For every learner</p>
+          <h2>一人ひとりのペースで、音楽が続く場所。</h2>
+        </div>
+        <div class="intro-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">01</span>
+            <h3>はじめてでも安心</h3>
+            <p>リズム遊び、歌、ソルフェージュを交えながら、読む・弾く・聴く力を自然に育てます。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">02</span>
+            <h3>好きな曲を大切に</h3>
+            <p>クラシックの基礎に加えて、ポップスや学校伴奏など、弾きたい気持ちをレッスンに取り入れます。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">03</span>
+            <h3>発表の機会も充実</h3>
+            <p>年1回の発表会と季節のミニコンサートで、目標を持ちながら楽しく成長できます。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="lessons">
+        <div class="section-heading">
+          <p class="eyebrow">Lessons</p>
+          <h2>年齢と目的に合わせたレッスン</h2>
+          <p>基礎づくり、表現力、継続しやすさのバランスを見ながら、毎回の内容を組み立てます。</p>
+        </div>
+
+        <div class="lesson-panel">
+          <div class="lesson-tabs" role="tablist" aria-label="レッスンコース">
+            <button class="lesson-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="lesson-child" id="tab-child" data-lesson-tab="child">幼児</button>
+            <button class="lesson-tab" type="button" role="tab" aria-selected="false" aria-controls="lesson-student" id="tab-student" data-lesson-tab="student">小学生</button>
+            <button class="lesson-tab" type="button" role="tab" aria-selected="false" aria-controls="lesson-adult" id="tab-adult" data-lesson-tab="adult">大人</button>
+            <button class="lesson-tab" type="button" role="tab" aria-selected="false" aria-controls="lesson-advanced" id="tab-advanced" data-lesson-tab="advanced">受験・発表</button>
+          </div>
+
+          <div class="lesson-content is-active" role="tabpanel" id="lesson-child" aria-labelledby="tab-child" data-lesson-content="child">
+            <h3>幼児プレピアノ</h3>
+            <p>音を聴く、拍を感じる、指を動かす。遊びの中で音楽の土台をつくる30分レッスンです。</p>
+            <ul>
+              <li>リズムカードと歌を使った導入</li>
+              <li>姿勢と手の形を無理なく習慣化</li>
+              <li>保護者への練習メモつき</li>
+            </ul>
+          </div>
+
+          <div class="lesson-content" role="tabpanel" id="lesson-student" aria-labelledby="tab-student" data-lesson-content="student" hidden>
+            <h3>小学生ベーシック</h3>
+            <p>読譜・テクニック・表現を少しずつ広げ、家での練習が自分で進められる状態を目指します。</p>
+            <ul>
+              <li>教材と好きな曲の併用</li>
+              <li>学校伴奏や合唱曲にも対応</li>
+              <li>発表会前の集中サポート</li>
+            </ul>
+          </div>
+
+          <div class="lesson-content" role="tabpanel" id="lesson-adult" aria-labelledby="tab-adult" data-lesson-content="adult" hidden>
+            <h3>大人のピアノ</h3>
+            <p>初めての方も再開の方も、弾きたい曲と基礎練習を組み合わせて、気持ちよく続けられる内容にします。</p>
+            <ul>
+              <li>月2回から相談可能</li>
+              <li>クラシック、映画音楽、ポップス対応</li>
+              <li>指使いと譜読みを丁寧に確認</li>
+            </ul>
+          </div>
+
+          <div class="lesson-content" role="tabpanel" id="lesson-advanced" aria-labelledby="tab-advanced" data-lesson-content="advanced" hidden>
+            <h3>受験・コンクール・発表会</h3>
+            <p>目標日から逆算して、選曲、譜読み、暗譜、表現、舞台マナーまで計画的に整えます。</p>
+            <ul>
+              <li>ソルフェージュと楽典の補強</li>
+              <li>録音を使った客観的な振り返り</li>
+              <li>本番前リハーサル対応</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted-band" id="price">
+        <div class="section-heading compact">
+          <p class="eyebrow">Price</p>
+          <h2>料金</h2>
+          <p>入会前にレッスン内容と通いやすい曜日をご相談いただけます。</p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card">
+            <p class="price-label">月3回</p>
+            <h3>スタンダード</h3>
+            <p class="price"><span>8,800</span>円 / 月</p>
+            <p>30分の個人レッスン。はじめての方、基礎をじっくり進めたい方へ。</p>
+          </article>
+          <article class="price-card highlighted">
+            <p class="price-label">人気</p>
+            <h3>しっかり上達</h3>
+            <p class="price"><span>12,800</span>円 / 月</p>
+            <p>45分の個人レッスン。曲の仕上げや表現まで丁寧に取り組みます。</p>
+          </article>
+          <article class="price-card">
+            <p class="price-label">月2回</p>
+            <h3>大人・再開</h3>
+            <p class="price"><span>7,700</span>円 / 月</p>
+            <p>忙しい方にも続けやすい隔週ペース。曜日固定・振替はご相談ください。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section teacher-section" id="teacher">
+        <div class="teacher-copy">
+          <p class="eyebrow">Teacher</p>
+          <h2>講師について</h2>
+          <p>音楽大学ピアノ専攻卒業。演奏活動と並行して、幼児から大人までの個人レッスンを担当。生徒さんの小さな変化を見逃さず、安心して挑戦できる声かけを大切にしています。</p>
+          <ul class="check-list">
+            <li>音楽大学ピアノ専攻卒業</li>
+            <li>指導歴12年</li>
+            <li>保育園・合唱伴奏指導の経験あり</li>
+          </ul>
+        </div>
+        <aside class="teacher-note" aria-label="教室の方針">
+          <h3>大切にしていること</h3>
+          <p>正しく弾くことだけでなく、音を聴いて選ぶ力、練習の仕方を自分で考える力を育てます。</p>
+        </aside>
+      </section>
+
+      <section class="section flow-section">
+        <div class="section-heading compact">
+          <p class="eyebrow">Trial lesson</p>
+          <h2>体験レッスンの流れ</h2>
+        </div>
+        <ol class="flow-list">
+          <li>
+            <span>1</span>
+            <h3>お問い合わせ</h3>
+            <p>年齢、経験、希望曜日をお知らせください。</p>
+          </li>
+          <li>
+            <span>2</span>
+            <h3>30分の体験</h3>
+            <p>教室の雰囲気、教材、進め方を実際に確認できます。</p>
+          </li>
+          <li>
+            <span>3</span>
+            <h3>通い方の相談</h3>
+            <p>無理なく続けられる曜日とコースを一緒に決めます。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section muted-band" id="faq">
+        <div class="section-heading compact">
+          <p class="eyebrow">FAQ</p>
+          <h2>よくある質問</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>楽器が家にない場合でも始められますか？</summary>
+            <p>最初はキーボードでも始められます。上達に合わせて、電子ピアノやアコースティックピアノの選び方もご相談いただけます。</p>
+          </details>
+          <details>
+            <summary>振替レッスンはありますか？</summary>
+            <p>学校行事や体調不良など、事前にご連絡いただいた場合は月1回まで振替をご相談いただけます。</p>
+          </details>
+          <details>
+            <summary>発表会への参加は必須ですか？</summary>
+            <p>参加は任意です。無理に舞台へ立つのではなく、目標づくりの一つとしてご提案しています。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="trial">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>無料体験レッスン受付中</h2>
+          <p>希望曜日やレッスンの目的がまだ決まっていなくても大丈夫です。まずは雰囲気を見にいらしてください。</p>
+          <div class="contact-lines">
+            <a href="tel:0300000000">03-0000-0000</a>
+            <a href="mailto:info@example.com">info@example.com</a>
+          </div>
+        </div>
+
+        <form class="contact-form" data-contact-form>
+          <label>
+            お名前
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>
+            メールアドレス
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>
+            ご希望
+            <select name="course" required>
+              <option value="">選択してください</option>
+              <option>幼児プレピアノ</option>
+              <option>小学生ベーシック</option>
+              <option>大人のピアノ</option>
+              <option>受験・コンクール・発表会</option>
+            </select>
+          </label>
+          <label>
+            メッセージ
+            <textarea name="message" rows="4" placeholder="年齢、経験、希望曜日など"></textarea>
+          </label>
+          <button class="button primary form-button" type="submit">
+            送信内容を確認
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </button>
+          <p class="form-status" role="status" data-form-status></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>ひだまりピアノ教室</strong></p>
+      <p>東京都○○区○○ 1-2-3 / 平日 14:00-20:00・土曜 10:00-17:00</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
